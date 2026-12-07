@@ -1,4 +1,6 @@
-## Hi there 👋
+## Saya merupakan lulusan Ekonomi Pembangunan Universitas Trunojoyo Madura dengan konsentrasi Perencanaan Pembangunan. Memiliki ketertarikan pada bidang administrasi, komunikasi, pengelolaan informasi, dan pengembangan program. 
+
+Memiliki pengalaman dalam organisasi kemahasiswaan, hubungan masyarakat, serta kegiatan sosial dan kewirausahaan. Terbiasa bekerja secara kolaboratif, mengoordinasikan kegiatan, menjalin relasi, dan mengelola kebutuhan administrasi. Saya memiliki kemampuan adaptasi yang baik, bertanggung jawab, serta berorientasi pada pengembangan diri dan pencapaian hasil kerja yang optimal.
 
 <!--
 **KEMALARISKY/kemalarisky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
