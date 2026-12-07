@@ -1,10 +1,12 @@
-Aboute me<img 
+Aboute me
+<img width="3844" height="5765" alt="IMG_6894 (1)" src="https://github.com/user-attachments/assets/6f9ff99d-bdd3-485c-ba8e-e9bbbee60cdc" />
+
            Saya merupakan lulusan Ekonomi Pembangunan Universitas Trunojoyo Madura dengan konsentrasi Perencanaan Pembangunan. Memiliki ketertarikan pada bidang administrasi, komunikasi, pengelolaan informasi, dan pengembangan program. 
 Memiliki pengalaman dalam organisasi kemahasiswaan, hubungan masyarakat, serta kegiatan sosial dan kewirausahaan. Terbiasa bekerja secara kolaboratif, mengoordinasikan kegiatan, menjalin relasi, dan mengelola kebutuhan administrasi. Saya memiliki kemampuan adaptasi yang baik, bertanggung jawab, serta berorientasi pada pengembangan diri dan pencapaian hasil kerja yang optimal.
-<img width="1844" height="3765" alt="IMG_6894 (1)" src="https://github.com/user-attachments/assets/b60badf3-ace8-46b8-a14d-9c7e2fea77ce" />
 
 
-<!--
+
+<!-- contact 
 **KEMALARISKY/kemalarisky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
